@@ -53,7 +53,7 @@ Soy **Todologo**, un #### que viaja entre dimensiones experimentando, yendo de p
 <div align="center">
 *"¿Que Por qué lo hago? -Porque puedo."*
   
-### Gracias por visitar mi imención. No vuelvas pronto 🌀
-> *Deja de tocar mis cosas Morty!!*
+### Gracias por visitar mi dimención. No vuelvas pronto 🌀
+> *Soy un científico; porque invento, transformo, creo y destruyo con un propósito.*
 <img src="https://i.pinimg.com/originals/fa/f6/74/faf674be6b48113668aa5acefe4ed12d.gif" width="300"/>
 </div>  
